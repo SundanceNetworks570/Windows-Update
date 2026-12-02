@@ -62318,6 +62318,51 @@
     "knownIssues": ""
   },
   {
+    "title": "Chromium CVE-2026-87564: Type confusion in V8",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87564",
+    "releaseDate": "Tue, 01 Dec 2026 01:30:30 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2026-87564"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2026-87564",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "CVE-2023-35373 Mono Authenticode Validation Spoofing Vulnerability",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-35373",
+    "releaseDate": "Tue, 01 Dec 2026 01:12:07 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2023-35373"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2023-35373",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "CVE-2022-35737 MITRE: CVE-2022-35737 SQLite allows an array-bounds overflow",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-35737",
+    "releaseDate": "Tue, 01 Dec 2026 01:06:39 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2022-35737"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2022-35737",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
     "title": "CVE-2026-88078 Microsoft Edge (Chromium-based) Spoofing Vulnerability",
     "description": "CWE added. Informational change only.",
     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-88078",
@@ -68753,21 +68798,6 @@
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-68821 Windows Package Manager Elevation of Privilege Vulnerability",
-    "description": "Changes made to the security updates links and information.  This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-68821",
-    "releaseDate": "Sat, 29 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-68821"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-68821",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
     "title": "CVE-2026-83844 Windows Paint Remote Code Execution Vulnerability",
     "description": "Added an FAQ and updated the CVSS score. This is an informational change only.",
     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83844",
@@ -68794,186 +68824,6 @@
     "kbs": [],
     "knownIssuesUrl": "",
     "cve": "CVE-2025-10502",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-64899 Microsoft Office Information Disclosure Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-64899",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-64899"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-64899",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-65775 Windows Win32k Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65775",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-65775"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-65775",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-65776 Windows Win32k Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65776",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-65776"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-65776",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62823 Windows DHCP Server Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62823",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62823"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62823",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62889 Windows Secure Socket Tunneling Protocol (SSTP) Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62889",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62889"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62889",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-59134 Remote Desktop Client Remote Code Execution Vulnerability",
-    "description": "Acknowledgement Updated",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-59134",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-59134"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-59134",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-49177 Windows TCP/IP Information Disclosure Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-49177",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-49177"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-49177",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-55134 Microsoft Word Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-55134",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-55134"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-55134",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-50448 Windows NTFS Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50448",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-50448"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-50448",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-50344 Windows OLE Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50344",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-50344"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-50344",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-50462 Windows Ancillary Function Driver for WinSock Elevation of Privilege Vulnerability",
-    "description": "Acknowledgement Updated",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50462",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-50462"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-50462",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-26174 Windows Server Update Service (WSUS) Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-26174",
-    "releaseDate": "Mon, 31 Aug 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-26174"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-26174",
     "kb": "",
     "knownIssues": ""
   },
