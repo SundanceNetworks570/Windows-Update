@@ -67718,62 +67718,62 @@
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-58641 .NET Elevation of Privilege Vulnerability",
-    "description": "Added SkiaSharp 4.151.2 to the affected software table.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58641",
-    "releaseDate": "Thu, 03 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
+    "description": "<p>Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.</p>",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
+    "releaseDate": "Thu, 03 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-58641"
+      "CVE-2026-69515"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-58641",
+    "cve": "CVE-2026-69515",
     "kb": "",
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-58612 PowerShell Information Disclosure Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-58612",
-    "releaseDate": "Thu, 03 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
+    "description": "<p>Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.</p>",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
+    "releaseDate": "Thu, 03 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-58612"
+      "CVE-2026-133300"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-58612",
+    "cve": "CVE-2026-133300",
     "kb": "",
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-62815 Microsoft QUIC Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62815",
-    "releaseDate": "Thu, 03 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
+    "description": "<p>Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.</p>",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
+    "releaseDate": "Thu, 03 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-62815"
+      "CVE-2026-118743"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-62815",
+    "cve": "CVE-2026-118743",
     "kb": "",
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-69414 Microsoft Defender Elevation of Privilege Vulnerability",
-    "description": "Microsoft has released an update to the Microsoft Malware Protection Engine that addresses the vulnerability identified by CVE-2026-69414.  Please see the FAQ for more information on how to check if the new version has been installed.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69414",
-    "releaseDate": "Thu, 03 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
+    "description": "<p>Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.</p>",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+    "releaseDate": "Thu, 03 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-69414"
+      "CVE-2026-139934"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-69414",
+    "cve": "CVE-2026-139934",
     "kb": "",
     "knownIssues": ""
   },
