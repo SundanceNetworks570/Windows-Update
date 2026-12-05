@@ -68651,6 +68651,67 @@
     "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
     "description": "Information published.",
     "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
+    "releaseDate": "Sat, 05 Dec 2026 01:17:18 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2025-10502"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2025-10502",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
+    "releaseDate": "Sat, 05 Dec 2026 01:17:09 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2024-7533",
+      "CVE-2024-7532"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2024-7533, CVE-2024-7532",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+    "releaseDate": "Sat, 05 Dec 2026 01:14:58 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2025-6558"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2025-6558",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
+    "releaseDate": "Sat, 05 Dec 2026 01:14:29 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2023-1531"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2023-1531",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
     "releaseDate": "Sat, 03 Oct 2026 02:05:04 -0700",
     "source": "MSRC RSS",
     "cves": [
@@ -81545,21 +81606,6 @@
     "kbs": [],
     "knownIssuesUrl": "",
     "cve": "CVE-2026-83844",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-50376 Windows Remote Desktop Client Information Disclosure Vulnerability",
-    "description": "Acknowledgment updated",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-50376",
-    "releaseDate": "Fri, 04 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-50376"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-50376",
     "kb": "",
     "knownIssues": ""
   },
