@@ -80452,32 +80452,32 @@
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-85921 Windows Secure Kernel Mode Elevation of Privilege Vulnerability",
-    "description": "<p>Double free in Windows Secure Kernel Mode allows an authorized attacker to elevate privileges locally.</p>",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85921",
-    "releaseDate": "Mon, 14 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-105519 Microsoft Internet Information Services Remote Code Execution Vulnerability",
+    "description": "Information published.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519",
+    "releaseDate": "Mon, 14 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-85921"
+      "CVE-2026-105519"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-85921",
+    "cve": "CVE-2026-105519",
     "kb": "",
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-62721 Windows User-Mode Power Service (UMPS) Elevation of Privilege Vulnerability",
-    "description": "The CVE was updated with links to security updates for Windows 11, version 26H1, 25H2, and 24H2 to address a missed fix. Microsoft recommends installing these updates as soon as possible.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62721",
-    "releaseDate": "Mon, 14 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-130134 Microsoft Office Visio Remote Code Execution Vulnerability",
+    "description": "Corrected CVSS score. This is an informational change only.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-130134",
+    "releaseDate": "Mon, 14 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-62721"
+      "CVE-2026-130134"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-62721",
+    "cve": "CVE-2026-130134",
     "kb": "",
     "knownIssues": ""
   },
