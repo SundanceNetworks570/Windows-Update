@@ -4950,17 +4950,47 @@
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-85880 Windows Advanced Local Procedure Call (ALPC) Elevation of Privilege Vulnerability",
-    "description": "CVSS vector modified to correct the temporal Exploit Code Maturity setting.  This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85880",
-    "releaseDate": "Wed, 16 Sep 2026 07:00:00 -0700",
+    "title": "Chromium CVE-2026-134401: Improper input validation",
+    "description": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
+    "releaseDate": "Wed, 16 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-85880"
+      "CVE-2026-134401"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-85880",
+    "cve": "CVE-2026-134401",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "Chromium CVE-2026-126882: Information leak",
+    "description": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
+    "releaseDate": "Wed, 16 Dec 2026 08:00:00 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2026-126882"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2026-126882",
+    "kb": "",
+    "knownIssues": ""
+  },
+  {
+    "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
+    "description": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
+    "releaseDate": "Wed, 16 Dec 2026 08:00:00 -0800",
+    "source": "MSRC RSS",
+    "cves": [
+      "CVE-2026-118740"
+    ],
+    "kbs": [],
+    "knownIssuesUrl": "",
+    "cve": "CVE-2026-118740",
     "kb": "",
     "knownIssues": ""
   },
