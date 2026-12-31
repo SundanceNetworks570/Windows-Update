@@ -1,256 +1,31 @@
 [
   {
-    "title": "CVE-2026-69451 Windows Management Instrumentation Elevation of Privilege Vulnerability",
+    "title": "CVE-2026-142746 Windows Universal Plug and Play (UPnP) Device Host Information Disclosure Vulnerability",
     "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69451",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-142746",
+    "releaseDate": "Wed, 30 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-69451"
+      "CVE-2026-142746"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-69451",
+    "cve": "CVE-2026-142746",
     "kb": "",
     "knownIssues": ""
   },
   {
-    "title": "CVE-2026-69504 Windows NTFS Information Disclosure Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69504",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
+    "title": "CVE-2026-145337 Remote Desktop Client Spoofing Vulnerability",
+    "description": "Added FAQ information. This is an informational change only.",
+    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145337",
+    "releaseDate": "Wed, 30 Dec 2026 08:00:00 -0800",
     "source": "MSRC RSS",
     "cves": [
-      "CVE-2026-69504"
+      "CVE-2026-145337"
     ],
     "kbs": [],
     "knownIssuesUrl": "",
-    "cve": "CVE-2026-69504",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-69605 Microsoft Install Service Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69605",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-69605"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-69605",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-69712 Windows Key Distribution Center Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69712",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-69712"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-69712",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-70562 Windows Audio Service Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70562",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-70562"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-70562",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-70125 Microsoft Office Outlook Remote Code Execution Vulnerability",
-    "description": "CWE added. Informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70125",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-70125"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-70125",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-69288 Windows GDI+ Information Disclosure Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69288",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-69288"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-69288",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-69328 Windows Storage Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69328",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-69328"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-69328",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-69586 Microsoft Windows PDF Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69586",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-69586"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-69586",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62699 Windows Universal Disk Format File System Driver (UDFS) Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62699",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62699"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62699",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62722 Microsoft Brokering File System Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62722",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62722"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62722",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62758 Windows Remote Access Connection Manager Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62758",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62758"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62758",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-62784 Microsoft Local Security Authority Server (lsasrv) Remote Code Execution Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-62784",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-62784"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-62784",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-65787 Desktop Window Manager Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-65787",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-65787"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-65787",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-66804 Microsoft Windows Cross Device Service Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-66804",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-66804"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-66804",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-61938 Windows Installer Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-61938",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-61938"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-61938",
-    "kb": "",
-    "knownIssues": ""
-  },
-  {
-    "title": "CVE-2026-49800 Windows Web Proxy Auto-Discovery Protocol (WPAD) Elevation of Privilege Vulnerability",
-    "description": "Updated an acknowledgement. This is an informational change only.",
-    "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-49800",
-    "releaseDate": "Wed, 30 Sep 2026 07:00:00 -0700",
-    "source": "MSRC RSS",
-    "cves": [
-      "CVE-2026-49800"
-    ],
-    "kbs": [],
-    "knownIssuesUrl": "",
-    "cve": "CVE-2026-49800",
+    "cve": "CVE-2026-145337",
     "kb": "",
     "knownIssues": ""
   },
